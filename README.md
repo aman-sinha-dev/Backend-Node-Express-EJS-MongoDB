@@ -1,7 +1,9 @@
 # BackEnd (NodeJs ExpressJs EJS MongoDB)
 
 
-#### 🙏🏻Welcome to our Repository. In this repo, you will **learn A to Z about Backend.**
+#### 🙏🏻 Welcome to our Repository. In this repo, you will **learn A to Z about Backend.**
+
+> Maintained by [Aman Kumar Sinha](https://amankumarsinha.com) - Software Engineer.
 
 Steps to setup a backend for any project.
 
@@ -632,10 +634,10 @@ Explore these beginner-friendly projects, featuring authentication and authoriza
      - User-Centric Viewing: Browse through all posts authored by a specific user.
      - Profile Enhancement: Upload and update profile images with ease.
      - Engagement Features: Like and unlike posts to interact with content dynamically.
-   - [GitHub Repository Link](https://github.com/AmanKumarSinhaGitHub/Blog-Post.git)
+   - [GitHub Repository Link](https://github.com/aman-sinha-dev/Blog-Post.git)
   
 2. **To Do App**
-   - [GitHub Repository Link](https://github.com/AmanKumarSinhaGitHub/Backend-Node-Express-EJS-MongoDB)
+   - [GitHub Repository Link](https://github.com/aman-sinha-dev/Backend-Node-Express-EJS-MongoDB)
    - [Live Demo](https://to-do-list-rz0n.onrender.com/)
 
 
@@ -647,6 +649,8 @@ This project is licensed under the [Creative Commons Attribution-NonCommercial 4
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
+## Author
 
+- **Aman Kumar Sinha** — [Portfolio](https://amankumarsinha.com) · [GitHub](https://github.com/aman-sinha-dev) · [LinkedIn](https://www.linkedin.com/in/amankumarsinha/)
 
 
